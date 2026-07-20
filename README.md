@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi 👋, I'm Meryame Essoussi
 
-<!--
-**essoussimeryame322-png/essoussimeryame322-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Full Stack Web Developer
 
-Here are some ideas to get you started:
+Passionate about building modern and responsive web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tech Stack
+
+- 🌐 HTML5
+- 🎨 CSS3
+- ⚡ JavaScript
+- ⚛️ React.js
+- 🐘 PHP
+- 🚀 Laravel
+- 🗄️ MySQL
+- 🍃 MongoDB
+- 🔧 Git & GitHub
+
+### 📂 Featured Projects
+
+- 🚗 Car Rental Management System
+- 🌍 Morocco Tourism Website
+- 🏥 Doctor Appointment System
+- 🛒 HomeCraft E-commerce
+
+### 📫 Contact
+
+📍 Marrakech, Morocco
+
+⭐ Thanks for visiting my profile!
